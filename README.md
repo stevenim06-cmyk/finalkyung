@@ -4,7 +4,7 @@
 - `STEP_01/index.html` : 홈 화면·소개·접이식 설명
 - `STEP_02/index.html` : 1단계 + 외부 영상·로컬 MP4·오디오 페이지 2개
 - `STEP_03/index.html` : 2단계 + 12개 이미지 갤러리·확대 팝업
-- `assets/` : 교육용 일러스트 JPG 12개, MP4 1개, 창작 샘플 MP3 2개, 공통 CSS/JS
+- `assets/` : 교육용 일러스트 JPG 12개, MP4 1개, 창작 샘플 MP3 2개,   공통 CSS/JS
 - `vendor/` : 첨부 샘플에 포함되어 있던 jQuery 3.7.1(MIT) 오프라인 보조 라이브러리
 
 ## 사용
